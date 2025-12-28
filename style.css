@@ -1,0 +1,184 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+/* HEADER */
+.main-header{
+  background:#0d6efd;
+  color:white;
+  padding:15px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.main-header nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+}
+
+.login-btn, .signup-btn{
+  background:white;
+  color:#0d6efd !important;
+  padding:6px 12px;
+  border-radius:5px;
+  margin-left:5px;
+}
+
+/* LAYOUT 1 */
+.layout-one{
+  padding:40px;
+  background:#f4f6fb;
+  text-align:center;
+}
+
+.job-grid{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.job-card{
+  background:white;
+  width:220px;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.job-card img{
+  width:80px;
+}
+
+/* LAYOUT 2 */
+.layout-two{
+  padding:40px;
+  background:#141e30;
+  color:white;
+}
+
+.job-list{
+  background:white;
+  color:black;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  padding:15px;
+  margin:15px auto;
+  max-width:500px;
+  border-radius:10px;
+}
+
+.job-list img{
+  width:70px;
+}
+
+/* LOGIN/SIGNUP MODAL */
+.login-modal{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-modal:target{
+  display:flex;
+}
+
+.login-box{
+  background:white;
+  padding:30px;
+  width:300px;
+  border-radius:10px;
+  text-align:center;
+}
+
+.login-box input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+}
+
+.login-box button{
+  width:100%;
+  padding:10px;
+  background:#0d6efd;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.close{
+  display:block;
+  margin-top:10px;
+  text-decoration:none;
+  color:red;
+}
+
+/* FOOTER */
+
+.site-footer{
+  background:#0d6efd;
+  color:#fff;
+  padding:40px 20px 10px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.footer-box{
+  width:22%;
+}
+
+.footer-box h3{
+  margin-bottom:10px;
+}
+
+.footer-box a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.footer-box i{
+  margin-right:8px;
+}
+
+.social-icons a{
+  display:inline-block;
+  margin-right:10px;
+  font-size:18px;
+  background:#fff;
+  color:#0d6efd;
+  width:35px;
+  height:35px;
+  text-align:center;
+  line-height:35px;
+  border-radius:50%;
+  transition:0.3s;
+}
+
+.social-icons a:hover{
+  background:#ffc107;
+  color:#000;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:20px;
+  border-top:1px solid rgba(255,255,255,0.3);
+  padding-top:10px;
+}
